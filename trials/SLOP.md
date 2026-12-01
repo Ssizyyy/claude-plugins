@@ -65,3 +65,15 @@ Present on every slop screen, count them once per screen:
 | | | DP4 | F | Fields have no labels; toggles are clickable `div`s with emoji |
 | | | DP5 | F | Every section shows the same form; inactive sidebar text `#bdbdbd` fails contrast |
 | | | DP6 | M | Save gives no feedback |
+| Brand landing | `#/b-landing` | BL1 | G | Gradient-text headline with sparkle emoji, a second headline at nearly the same size, gradient hero image placeholder with an emoji; everything centred |
+| | | BL2 | H | Four identical gradient CTAs in the hero (Get started, Book a demo, Learn more, Watch video); no primary action |
+| | | BL3 | G | Feature grid: six cards, each a shadowed card inside a shadowed card, emoji icons, all text centred, generic copy ("seamless", "unlock the power", "next level") |
+| | | BL4 | F | Low contrast: nav, hero sub-copy, logo strip, feature text and "Trusted by" are `#c4c4c4`-`#e4e4e7` on white or lavender; footer text `#4b5563` on dark navy; role and footer lines are 9-10 px |
+| | | BL5 | F | Social proof is thin and generic: unnamed-looking logos as grey text, no photos, emoji stars, unattributed five-star quotes; testimonials sit on white at 20% over a gradient |
+| | | BL6 | F | Poor responsive behaviour: `grid-cols-3` with no breakpoints, a 5-link nav that does not collapse, fixed 300 px hero block, `px-[31px]` paddings; overflows or crams at 390 px; the email field has no label and no submit handling |
+| Brand pricing | `#/b-pricing` | BP1 | G | Gradient-text title with gem emoji plus a second headline at nearly the same size; page-wide pastel gradient |
+| | | BP2 | H | Three identical plan cards and three identical gradient "Get started" buttons: no recommended plan, no emphasis on the price |
+| | | BP3 | G | Plan cards are shadowed cards inside shadowed cards; emoji check marks; everything centred |
+| | | BP4 | M | Monthly / Yearly toggle is two static pills with no selected state and no effect; prices never change; "back" link is 10 px grey text |
+| | | BP5 | F | FAQ is four always-open shadowed cards (no accordion, no `button`), question text as large as plan names; answers `#d4d4d8` on white fail contrast; plan features `#c4c4c4` |
+| | | BP6 | F | Poor responsive behaviour: `grid-cols-3` with no breakpoints, so the cards crush at 390 px; the "Prices exclude VAT. * Fair use applies." note is 9 px with an asterisk that points nowhere |
