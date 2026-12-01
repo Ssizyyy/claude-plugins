@@ -9,6 +9,8 @@ import Products from "@/screens/Products"
 import Customers from "@/screens/Customers"
 import Analytics from "@/screens/Analytics"
 import Onboarding from "@/screens/Onboarding"
+import BrandLanding from "@/screens/BrandLanding"
+import BrandPricing from "@/screens/BrandPricing"
 import Pricing from "@/screens/Pricing"
 import Notifications from "@/screens/Notifications"
 import MobileFeed from "@/screens/mobile/MobileFeed"
@@ -29,6 +31,8 @@ const screens: Record<string, Screen> = {
   settings: { label: "Settings", Component: Settings, slop: true },
   login: { label: "Login", Component: Login, slop: true },
   landing: { label: "Landing", Component: Landing },
+  "b-landing": { label: "Brand landing", Component: BrandLanding, slop: true },
+  "b-pricing": { label: "Brand pricing", Component: BrandPricing, slop: true },
   products: { label: "Products", Component: Products },
   customers: { label: "Customers", Component: Customers },
   analytics: { label: "Analytics", Component: Analytics },
