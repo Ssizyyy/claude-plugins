@@ -11,6 +11,7 @@ This repository bundles skills written by other people. Each keeps its own licen
 | `impeccable` | https://github.com/pbakaus/impeccable (Paul Bakaus) | `0d6b47ea19b6` (`.agents/skills/impeccable`) | Apache-2.0 (see its LICENSE and NOTICE.md) | no |
 | `frontend-design` | Anthropic's `frontend-design` skill (https://github.com/anthropics/skills) | `41bbe19d1a1a` | Apache-2.0 (see its LICENSE.txt) | added `disable-model-invocation: true` to the front matter, marked with a comment in the file |
 | `modern-web-guidance` | https://github.com/GoogleChrome/modern-web-guidance (`skills/modern-web-guidance`; authored in https://github.com/GoogleChrome/modern-web-guidance-src) | `4dd968349e54` | Apache-2.0 (see its LICENSE) | added `disable-model-invocation: true` to the front matter, marked with a comment in the file; every `modern-web-guidance@latest` in the text is pinned to `@1.0.0` (`replace` in `upstream.json`) |
+| `awwwards`, `jury` | https://github.com/juliobsz/skills | `65131d38dc52` | MIT | added `disable-model-invocation: true` to the front matter, marked with a comment in the file |
 
 ## Component metadata in `ui-component-catalog`
 

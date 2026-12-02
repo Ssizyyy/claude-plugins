@@ -75,6 +75,8 @@ Typecheck and build. Screenshot the same screens and states as the before, in li
 
 On a login page, `design-stack:frontend-design` beat this whole stack. It suits screens that are read once and should feel like the product's front door: login, onboarding, landing, and the first-run empty state. For these pages, use `frontend-design` instead of step 1. It is invoke-only, so the model cannot call it: read `../frontend-design/SKILL.md` (relative to this skill's base directory) and follow it. Keep steps 2 to 5. Don't stack it with taste on the same screen, because their rules conflict. Check `design-stack:ui-component-catalog` for sections (hero, features, stats, FAQ, footer) and effects before building them: blocks are starting points, so re-skin them to the tokens and rewrite the copy.
 
+**Ask once which approach to use** on a brand or marketing page (login, landing, pricing, onboarding): (a) the existing path above, or (b) the awwwards path, where impeccable unslops the page, `/awwwards` makes it premium, and `/jury` scores it, with the top fixes applied and a second score. Default to (a) if the user doesn't choose or can't be asked. Path (a) is unchanged. For (b), read `awwwards-path.md` (next to this file) and follow it in place of steps 1 to 3. It may add packages (gsap, lenis, ogl, fonts) and `jury` needs a production build plus Playwright and axe-core in `~/.cache/jury`: tell the user before anything installs. App screens never get the question.
+
 ## Evidence
 
 All trials were on one desktop app (Tauri + React + shadcn), judged blind by one person, with one run per variant.

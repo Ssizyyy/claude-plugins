@@ -2,6 +2,12 @@
 
 Installs only pick up a release when `version` in `.claude-plugin/plugin.json` changes.
 
+## 2.8.0 (2026-12-02)
+
+- New optional awwwards path in `design-pass` for brand and marketing pages (login, landing, pricing, onboarding). It asks once: (a) the existing path, or (b) impeccable unslop, `/awwwards` to make it premium, `/jury` to score it, apply the top fixes, `/jury` again with a new critic. The default is (a), which behaves as before. Steps for (b) are in `design-pass/references/awwwards-path.md`.
+- Path (b) may add packages (gsap, lenis, ogl, fonts), and `jury` needs a production build plus Playwright and axe-core in `~/.cache/jury`. `design-pass` tells you before anything installs.
+- Bundled `awwwards` and `jury` from juliobsz/skills (MIT, pinned at `65131d38dc52`). Both are invoke-only.
+
 ## 2.7.0 (2026-11-15)
 
 - New optional "Choose components" step in `design-pass` (Safe and Free). Step 0 asks once, "Pick components in the gallery?"; no changes nothing. Yes: `design-pass/scripts/shortlist.mjs` (Node only, no dependencies) turns the screens' needs into a shortlist from the catalog and your gallery data: one default and up to four alternatives per need, plus up to six extras. It drops rejected, deleted and showpiece items, hides items that add a package in Safe mode, and reuses shared choices from earlier runs of the same project. You pick in the gallery (`#/select/<run-id>`); design-pass reads the result, marks used items `used` and reports each package added. Without the gallery it falls back to a numbered chat list.
