@@ -36,6 +36,8 @@ Only what the marketplace's `source` points at (`./plugins/design-stack`) reache
 
 Login, onboarding and landing pages swap step 1 for `frontend-design`, which beat the whole stack on a login page.
 
+On those brand pages `design-pass` also asks once whether to take the awwwards path instead of steps 1 to 3: impeccable unslop, `/awwwards`, then show the user; `/jury` and applying its fixes are separate asks (`design-pass/references/awwwards-path.md`). The default is the path above. `awwwards` and `jury` are third-party and invoke-only.
+
 The order came from blind A/B trials, summarised in the Evidence section of `plugins/design-stack/skills/design-pass/SKILL.md`. Read that before reordering steps or adding one.
 
 Claude can pick up `design-pass`, the skills it runs (`design-taste-frontend`, `break-ui`, `impeccable`), `ui-component-catalog` and `reactbits-tools` on its own. Emil Kowalski's motion skills, `pick-ui-library`, `frontend-design` and `modern-web-guidance` are invoke-only (`disable-model-invocation: true` in the front matter) and run only when a user names them. New helper or third-party skills default to invoke-only unless `design-pass` runs them, because every model-invocable skill adds its description to every session's context.
