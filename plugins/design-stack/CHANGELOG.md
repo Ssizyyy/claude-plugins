@@ -4,8 +4,8 @@ Installs only pick up a release when `version` in `.claude-plugin/plugin.json` c
 
 ## 2.8.0 (2026-12-02)
 
-- New optional awwwards path in `design-pass` for brand and marketing pages (login, landing, pricing, onboarding). It asks once: (a) the existing path, or (b) impeccable unslop, `/awwwards` to make it premium, `/jury` to score it, apply the top fixes, `/jury` again with a new critic. The default is (a), which behaves as before. Steps for (b) are in `design-pass/references/awwwards-path.md`.
-- Path (b) may add packages (gsap, lenis, ogl, fonts), and `jury` needs a production build plus Playwright and axe-core in `~/.cache/jury`. `design-pass` tells you before anything installs.
+- New optional awwwards path in `design-pass` for brand and marketing pages (login, landing, pricing, onboarding). It asks once: (a) the existing path, or (b) impeccable unslop, then `/awwwards` to make it premium, then it stops and shows you the result. It asks separately whether to run `/jury`, and after you see the scorecard, whether to apply the fixes and re-run `/jury` with a new critic. The default is (a), which behaves as before. Steps for (b) are in `design-pass/references/awwwards-path.md`.
+- Path (b) may add packages (gsap, lenis, ogl, fonts), and `jury`, if you choose it, needs a production build plus Playwright and axe-core in `~/.cache/jury`. `design-pass` tells you before anything installs.
 - Bundled `awwwards` and `jury` from juliobsz/skills (MIT, pinned at `65131d38dc52`). Both are invoke-only.
 
 ## 2.7.0 (2026-11-15)

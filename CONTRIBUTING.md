@@ -36,7 +36,7 @@ Only what the marketplace's `source` points at (`./plugins/design-stack`) reache
 
 Login, onboarding and landing pages swap step 1 for `frontend-design`, which beat the whole stack on a login page.
 
-On those brand pages `design-pass` also asks once whether to take the awwwards path instead of steps 1 to 3: impeccable unslop, `/awwwards`, `/jury`, apply the top fixes, `/jury` again (`design-pass/references/awwwards-path.md`). The default is the path above. `awwwards` and `jury` are third-party and invoke-only.
+On those brand pages `design-pass` also asks once whether to take the awwwards path instead of steps 1 to 3: impeccable unslop, `/awwwards`, then show the user; `/jury` and applying its fixes are separate asks (`design-pass/references/awwwards-path.md`). The default is the path above. `awwwards` and `jury` are third-party and invoke-only.
 
 The order came from blind A/B trials, summarised in the Evidence section of `plugins/design-stack/skills/design-pass/SKILL.md`. Read that before reordering steps or adding one.
 
