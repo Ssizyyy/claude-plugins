@@ -4,9 +4,9 @@ Installs only pick up a release when `version` in `.claude-plugin/plugin.json` c
 
 ## 2.9.0 (2026-12-18)
 
-- New optional awwwards path in `design-pass` for brand and marketing pages (login, landing, pricing, onboarding). It asks once: (a) the existing path, or (b) impeccable unslop, then `/awwwards` to make it premium, then it stops and shows you the result. It asks separately whether to run `/jury`, and after you see the scorecard, whether to apply the fixes and re-run `/jury` with a new critic. The default is (a), which behaves as before. Steps for (b) are in `design-pass/references/awwwards-path.md`.
+- New optional awwwards path in `design-pass-free` for brand and marketing pages (login, landing, pricing, onboarding). It asks once: (a) the existing path, or (b) impeccable unslop, then `/awwwards` to make it premium, then it stops and shows you the result. It asks separately whether to run `/jury`, and after you see the scorecard, whether to apply the fixes and re-run `/jury` with a new critic. The default is (a), which behaves as before. Steps for (b) are in `design-pass/references/awwwards-path.md`.
 - Path (b) replaces steps 1, 3 and 4; break-ui (step 2) and the before/after proof (step 5) still run after `/awwwards`.
-- Path (b) follows the mode. Safe (`design-pass`) adds no packages: effects use CSS and the Web Animations API, with no WebGL or smooth scroll. Free (`design-pass-free`) may add gsap, lenis, ogl and fonts after you say yes.
+- Path (b) is offered in Free mode only, because it needs packages and effects that Safe forbids. `design-pass` (Safe) runs path (a) and mentions `design-pass-free` once at the end. In Free, path (b) may add gsap, lenis, ogl and fonts after you say yes.
 - Playwright, axe-core and Chromium never go into your project. The awwwards QA scripts and `jury`, if you choose it, run from one install in `~/.cache/jury`; `jury` also needs a production build. `design-pass` tells you before anything installs.
 - Bundled `awwwards` and `jury` from juliobsz/skills (MIT, pinned at `65131d38dc52`). Both are invoke-only.
 
