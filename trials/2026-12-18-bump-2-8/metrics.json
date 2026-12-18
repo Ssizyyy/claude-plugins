@@ -1,0 +1,45 @@
+{
+  "before": {
+    "build": "pass",
+    "js": 1180765,
+    "css": 120638,
+    "jsGzip": 360581,
+    "cssGzip": 20061
+  },
+  "A": {
+    "build": "pass",
+    "js": 1196049,
+    "css": 127262,
+    "jsGzip": 364247,
+    "cssGzip": 21075,
+    "commits": [
+      "b6240ca 0 lock-prepare: brand lock indigo + gray + Geist (existing tokens); before captured, no code change",
+      "da4a7af 1 design-taste-frontend: Orders and Settings rebuilt on the app-screen run (accent-ladder, indigo lock)",
+      "29ce434 1 frontend-design: brand landing rebuilt (brand page, replaces taste step 1)",
+      "1787c57 2 break-ui: worst-case data (?data=worst in api.ts), never-truncated totals, thousands separators, titles on truncated cells",
+      "557b9aa 3 impeccable polish: tab indicator, save/delete feedback, stale Saved, switch state attrs (radix data-state), decorative fragment hidden from AT",
+      "a1c67b6 3 impeccable audit: 40px touch targets on phone for Refresh, Show more, Save, Reset; audit findings otherwise reported"
+    ],
+    "diff": "5 files changed, 401 insertions(+), 149 deletions(-)",
+    "uncommitted": 1,
+    "newPackages": []
+  },
+  "B": {
+    "build": "pass",
+    "js": 1193330,
+    "css": 126139,
+    "jsGzip": 363775,
+    "cssGzip": 21085,
+    "commits": [
+      "50ef429 trial setup: bump-2-8 variant B gets design-stack 2.8.0",
+      "415f4ed Step 0 lock and prepare: ?data=worst and ?data=many fixtures for orders and settings",
+      "7d71c6a Step 1 design-taste-frontend (app-screens) and frontend-design (b-landing): layout and states for orders, settings, b-landing",
+      "a80a7bc Step 2 break-ui: worst-case fix pass (mobile orders columns, name wrap, landing fixture uses ?data=worst)",
+      "465d388 Step 3a impeccable polish: 40px touch targets on orders controls",
+      "168fe10 Step 3b impeccable audit: tally contrast, no widow in feature text, aria-busy on loading table"
+    ],
+    "diff": "5 files changed, 418 insertions(+), 146 deletions(-)",
+    "uncommitted": 1,
+    "newPackages": []
+  }
+}
