@@ -2,6 +2,11 @@
 
 Installs only pick up a release when `version` in `.claude-plugin/plugin.json` changes.
 
+## 2.8.0 (2026-12-18)
+
+- Bundled third-party skills moved to current upstream: `impeccable` 4.4.0 → 4.13.16 (new surface modes, split new-work and critique references, `engine-checksums.txt`, motion-reviewer agent), `modern-web-guidance` (new guides: rating, js, context-menu, skeleton, teaser, element-shape and three performance guides; `interest-triggered-tooltips` is now `ui-components/tooltip`; `soft-edge-content-fade` removed), the `emilkowalski/skills` set (one new pin for all nine) and `frontend-design`.
+- `design-taste-frontend` stays on its v2 pin. Upstream rewrote it into a short `SKILL.md` with `subskills/` and `tools/`, and dropped the `library/`, `scripts/` and `references/` that `design-pass` relies on. It needs a trial before it can move.
+
 ## 2.7.0 (2026-11-15)
 
 - New optional "Choose components" step in `design-pass` (Safe and Free). Step 0 asks once, "Pick components in the gallery?"; no changes nothing. Yes: `design-pass/scripts/shortlist.mjs` (Node only, no dependencies) turns the screens' needs into a shortlist from the catalog and your gallery data: one default and up to four alternatives per need, plus up to six extras. It drops rejected, deleted and showpiece items, hides items that add a package in Safe mode, and reuses shared choices from earlier runs of the same project. You pick in the gallery (`#/select/<run-id>`); design-pass reads the result, marks used items `used` and reports each package added. Without the gallery it falls back to a numbered chat list.
