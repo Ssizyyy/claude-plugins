@@ -12,7 +12,7 @@ List the packages you expect (gsap, lenis, ogl, fonts) and wait for a yes. Choos
 
 ## Tools outside the project, both modes
 
-- **Never add Playwright or axe-core to the project**, even though `/awwwards` says to (`npm i -D playwright axe-core`). Its QA scripts (`shoot.mjs`, `audit.mjs`) resolve both from their working directory. Install them once into `~/.cache/jury`, as `/jury` does (plus `npx playwright install chromium`, a browser download), and run the scripts from there. Tell the user what will be installed and where, and wait for a yes. On a no, skip the scripted QA and rely on the `core.md` step 5 screenshots.
+- **Never add Playwright or axe-core to the project**, even though `/awwwards` says to (`npm i -D playwright axe-core`). Its QA scripts (`shoot.mjs`, `audit.mjs`) resolve both from their working directory. If the project already resolves both (`node -e "require.resolve('playwright')"`, same for `axe-core`), use them. Otherwise install them once into `~/.cache/jury`, as `/jury` does (plus `npx playwright install chromium`, a browser download), and run the scripts from there. Before installing, tell the user what and where, and wait for a yes. On a no, skip the scripted QA and rely on the `core.md` step 5 screenshots.
 - `jury` needs a production build of the page and the same `~/.cache/jury` install. Say so when you offer it, and wait for a yes before anything installs.
 
 ## Chain

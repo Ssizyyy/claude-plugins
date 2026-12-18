@@ -3,6 +3,7 @@
 **Slot:** optional path beside `design-pass` on brand pages. **Candidate:** `awwwards` and `jury` from juliobsz/skills at `65131d38dc52`.
 **A:** `design-pass` as on main (frontend-design, break-ui, impeccable polish and audit). **B:** impeccable, then `/awwwards`, then `/jury`, apply its top fixes, `/jury` again with a new critic.
 **Screens:** login, b-landing, b-pricing.
+**Mode:** A added no packages, as in Safe. B added gsap and two font packages, so it ran without the Safe lock, as Free allows. The shipped path (b) is therefore Free-only.
 
 ## Result
 
