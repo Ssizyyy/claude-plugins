@@ -142,6 +142,30 @@
       "replace": {
         "modern-web-guidance@latest": "modern-web-guidance@1.0.0"
       }
+    },
+    "awwwards": {
+      "dest": "plugins/design-stack/skills/awwwards",
+      "repo": "juliobsz/skills",
+      "path": "awwwards",
+      "commit": "65131d38dc5206b7cac77464fe98b40137d1a5fc",
+      "files": {
+        "LICENSE": "LICENSE"
+      },
+      "frontmatter": {
+        "disable-model-invocation": true
+      }
+    },
+    "jury": {
+      "dest": "plugins/design-stack/skills/jury",
+      "repo": "juliobsz/skills",
+      "path": "jury",
+      "commit": "65131d38dc5206b7cac77464fe98b40137d1a5fc",
+      "files": {
+        "LICENSE": "LICENSE"
+      },
+      "frontmatter": {
+        "disable-model-invocation": true
+      }
     }
   }
 }
