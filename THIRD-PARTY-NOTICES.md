@@ -5,12 +5,12 @@ This repository bundles skills written by other people. Each keeps its own licen
 | Skill folder | Source | Pinned commit | License | Changed here |
 | --- | --- | --- | --- | --- |
 | `design-taste-frontend` | https://github.com/Leonxlnx/taste-skill (`skills/taste-skill`) | `9919bcb11708` | MIT | folder renamed from `taste-skill`; contents unchanged |
-| `break-ui`, `pick-ui-library` | https://github.com/emilkowalski/skills (Emil Kowalski) | `e8a175de22ae` (break-ui), `85e8e2363b71` (pick-ui-library) | MIT | no (`pick-ui-library` is already invoke-only upstream) |
-| `emil-design-eng`, `animate`, `animation-performance`, `animation-vocabulary`, `improve-animations`, `find-animation-opportunities` | https://github.com/emilkowalski/skills | `2d228630ba14` (animation-performance), `85e8e2363b71` (the rest) | MIT | added `disable-model-invocation: true` to the front matter |
-| `review-animations` | https://github.com/emilkowalski/skills | `85e8e2363b71` | MIT | no (already invoke-only upstream) |
-| `impeccable` | https://github.com/pbakaus/impeccable (Paul Bakaus) | `0d6b47ea19b6` (`.agents/skills/impeccable`) | Apache-2.0 (see its LICENSE and NOTICE.md) | no |
-| `frontend-design` | Anthropic's `frontend-design` skill (https://github.com/anthropics/skills) | `41bbe19d1a1a` | Apache-2.0 (see its LICENSE.txt) | added `disable-model-invocation: true` to the front matter, marked with a comment in the file |
-| `modern-web-guidance` | https://github.com/GoogleChrome/modern-web-guidance (`skills/modern-web-guidance`; authored in https://github.com/GoogleChrome/modern-web-guidance-src) | `4dd968349e54` | Apache-2.0 (see its LICENSE) | added `disable-model-invocation: true` to the front matter, marked with a comment in the file; every `modern-web-guidance@latest` in the text is pinned to `@1.0.0` (`replace` in `upstream.json`) |
+| `break-ui`, `pick-ui-library` | https://github.com/emilkowalski/skills (Emil Kowalski) | `82d613b20ae1` | MIT | no (`pick-ui-library` is already invoke-only upstream) |
+| `emil-design-eng`, `animate`, `animation-performance`, `animation-vocabulary`, `improve-animations`, `find-animation-opportunities` | https://github.com/emilkowalski/skills | `82d613b20ae1` | MIT | added `disable-model-invocation: true` to the front matter |
+| `review-animations` | https://github.com/emilkowalski/skills | `82d613b20ae1` | MIT | no (already invoke-only upstream) |
+| `impeccable` | https://github.com/pbakaus/impeccable (Paul Bakaus) | `e27f603ee625` (`.agents/skills/impeccable`) | Apache-2.0 (see its LICENSE and NOTICE.md) | no |
+| `frontend-design` | Anthropic's `frontend-design` skill (https://github.com/anthropics/skills) | `c82f95bc9d46` | Apache-2.0 (see its LICENSE.txt) | added `disable-model-invocation: true` to the front matter, marked with a comment in the file |
+| `modern-web-guidance` | https://github.com/GoogleChrome/modern-web-guidance (`skills/modern-web-guidance`; authored in https://github.com/GoogleChrome/modern-web-guidance-src) | `f86bda736bdb` | Apache-2.0 (see its LICENSE) | added `disable-model-invocation: true` to the front matter, marked with a comment in the file; every `modern-web-guidance@latest` in the text is pinned to `@1.0.0` (`replace` in `upstream.json`) |
 | `awwwards`, `jury` | https://github.com/juliobsz/skills | `65131d38dc52` | MIT | added `disable-model-invocation: true` to the front matter, marked with a comment in the file |
 
 ## Component metadata in `ui-component-catalog`

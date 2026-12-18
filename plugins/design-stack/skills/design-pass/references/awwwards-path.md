@@ -10,7 +10,7 @@ Run them in this order: `core.md` step 0, chain steps 1 and 2 below, `core.md` s
 
 The mode from `core.md` step 0 still holds.
 
-- **Safe:** no new npm packages, so no gsap, lenis, ogl or font packages. Build the awwwards effects with CSS and the Web Animations API. The avoid-list holds: no WebGL or shaders, no smooth-scroll hijacking. Put the libraries that would have helped in the report. Choosing path b doesn't lift this.
+- **Safe:** no new npm packages, so no gsap, lenis, ogl or font packages. Build the awwwards effects with CSS and the Web Animations API. The avoid-list holds: no WebGL or shaders, no smooth-scroll hijacking. Put the libraries that would have helped in the report. Choosing path b doesn't lift this. Say so when you ask the question: Safe gives a reduced awwwards result (in the trial, the full chain added gsap and two font packages), and `/design-stack:design-pass-free` gives the full one.
 - **Free:** list the packages you expect (gsap, lenis, ogl, fonts) and wait for a yes. Choosing path b is not that yes. On a no, drop the package-needing effects and build without them.
 
 ## Tools outside the project, both modes
@@ -20,7 +20,7 @@ The mode from `core.md` step 0 still holds.
 
 ## Chain
 
-1. **Unslop**: run `design-stack:impeccable` (polish, then audit) on the screen and fix what it flags.
+1. **Unslop**: run `design-stack:impeccable` (polish, then audit) on the screen and fix what it flags. If the page is a careless first draft, follow impeccable's rule that a redesign replaces the old look rather than polishing it, still inside the step 0 locks.
 2. **Make it premium**: run `/awwwards` on the screen, keeping the step 0 locks (tokens, copy keys, data calls) unless the user lifted them. Then run `core.md` steps 2 and 5.
 3. **Stop and show the user the result** (screenshots, and the live page if it runs). Do not run `/jury` yet.
 4. **Ask whether to run `/jury`.** On a yes, run it on a production build and show the scorecard with its ranked fix list.
